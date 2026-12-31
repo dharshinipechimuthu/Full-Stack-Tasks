@@ -1,0 +1,150 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.hotel-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+}
+
+.hotel-card {
+  background: white;
+  max-width: 600px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.hotel-icon {
+  text-align: center;
+  font-size: 45px;
+}
+
+.hotel-card h1 {
+  text-align: center;
+  color: #333;
+}
+
+.hotel-subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.hotel-card label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #333;
+  font-weight: bold;
+}
+
+.hotel-card input,
+.hotel-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.date-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.hotel-card form > button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 7px;
+  background: #2196a6;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hotel-card form > button:hover {
+  background: #176b78;
+}
+
+.hotel-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  z-index: 1000;
+}
+
+.hotel-dialog {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.success-icon {
+  width: 55px;
+  height: 55px;
+  margin: auto;
+  border-radius: 50%;
+  background: #28a745;
+  color: white;
+  font-size: 35px;
+  line-height: 55px;
+}
+
+.hotel-dialog h2 {
+  color: #218838;
+}
+
+.hotel-dialog > p {
+  color: #666;
+}
+
+.reservation-details {
+  text-align: left;
+  background: #eaf7f8;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.reservation-details p {
+  color: #333;
+  margin: 12px 0;
+  word-break: break-word;
+}
+
+.hotel-dialog button {
+  width: 100%;
+  padding: 13px;
+  background: #2196a6;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.hotel-dialog button:hover {
+  background: #176b78;
+}
+
+@media (max-width: 500px) {
+  .date-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

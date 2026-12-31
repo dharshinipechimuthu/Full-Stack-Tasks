@@ -1,0 +1,96 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.feedback-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+}
+
+.feedback-card {
+  background: white;
+  max-width: 650px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.feedback-card h1 {
+  text-align: center;
+  color: #333;
+}
+
+.feedback-card > p {
+  text-align: center;
+  color: #777;
+}
+
+.feedback-card label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #444;
+}
+
+.feedback-card input,
+.feedback-card select,
+.feedback-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.feedback-card textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.feedback-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 22px;
+  border: none;
+  border-radius: 7px;
+  background: #667eea;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.feedback-card button:hover {
+  background: #5145cd;
+}
+
+.feedback-display {
+  margin-top: 30px;
+}
+
+.feedback-display h2 {
+  color: #333;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.feedback-item {
+  background: #f1f2ff;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.feedback-item h3 {
+  color: #5145cd;
+}
+
+.feedback-item p {
+  color: #444;
+  word-break: break-word;
+}

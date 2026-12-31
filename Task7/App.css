@@ -1,0 +1,184 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.attendance-container {
+  min-height: 100vh;
+  background: #f0f4f8;
+  font-family: Arial, sans-serif;
+  padding-bottom: 30px;
+}
+
+.attendance-header {
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+  text-align: center;
+  color: white;
+  padding: 35px 15px;
+}
+
+.attendance-header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.attendance-header p {
+  font-size: 16px;
+}
+
+.attendance-card {
+  max-width: 850px;
+  background: white;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.attendance-card h2 {
+  color: #333;
+  margin-bottom: 18px;
+}
+
+.add-student {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.add-student input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.add-student button {
+  padding: 12px 20px;
+  background: #11998e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.attendance-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.summary-box {
+  text-align: center;
+  padding: 18px;
+  border-radius: 8px;
+}
+
+.summary-box h3 {
+  font-size: 28px;
+  margin: 5px;
+}
+
+.summary-box p {
+  margin: 5px;
+}
+
+.present {
+  background: #e1f7e9;
+  color: #218838;
+}
+
+.absent {
+  background: #ffe5e5;
+  color: #dc3545;
+}
+
+.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.student-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.student-info h3 {
+  margin: 5px 0 10px;
+  color: #333;
+}
+
+.status {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.present {
+  color: #218838;
+  background: transparent;
+}
+
+.status.absent {
+  color: #dc3545;
+  background: transparent;
+}
+
+.status.not-marked {
+  color: #856404;
+  background: transparent;
+}
+
+.attendance-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.attendance-buttons button {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.present-btn {
+  background: #28a745;
+}
+
+.absent-btn {
+  background: #dc3545;
+}
+
+.total-students {
+  text-align: center;
+  margin-top: 25px;
+  padding: 15px;
+  background: #e9f9f1;
+  color: #11998e;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+@media (max-width: 550px) {
+  .student-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .attendance-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .add-student {
+    flex-direction: column;
+  }
+}

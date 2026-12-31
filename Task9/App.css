@@ -1,0 +1,150 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.flight-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+}
+
+.flight-card {
+  background: white;
+  max-width: 600px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.flight-icon {
+  text-align: center;
+  font-size: 45px;
+}
+
+.flight-card h1 {
+  text-align: center;
+  color: #333;
+}
+
+.flight-subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.flight-card label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #333;
+  font-weight: bold;
+}
+
+.flight-card input,
+.flight-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.city-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.flight-card form > button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 7px;
+  background: #4776e6;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.flight-card form > button:hover {
+  background: #3458b5;
+}
+
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  z-index: 1000;
+}
+
+.dialog-box {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.success-icon {
+  width: 55px;
+  height: 55px;
+  margin: auto;
+  border-radius: 50%;
+  background: #28a745;
+  color: white;
+  font-size: 35px;
+  line-height: 55px;
+}
+
+.dialog-box h2 {
+  color: #218838;
+}
+
+.dialog-box > p {
+  color: #666;
+}
+
+.booking-details {
+  text-align: left;
+  background: #f2f5ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.booking-details p {
+  color: #333;
+  margin: 12px 0;
+  word-break: break-word;
+}
+
+.dialog-box button {
+  width: 100%;
+  padding: 13px;
+  background: #4776e6;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.dialog-box button:hover {
+  background: #3458b5;
+}
+
+@media (max-width: 500px) {
+  .city-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
